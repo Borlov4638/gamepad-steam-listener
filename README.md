@@ -6,6 +6,7 @@ This is a simple program that listens to the gamepad events and trigger Steam la
 
 Code in steam-controller-listener.c is listening for specific event  
 (in this case, the gamepad button) and trigger Steam launch on 10th workspace of my hyprland.
+_For easy use i put executable in /usr/local/bin_
 
 Linux is listening for the gamepad connections and launches C code when gamepad is connected.
 
